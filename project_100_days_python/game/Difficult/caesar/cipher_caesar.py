@@ -32,4 +32,4 @@ if direction == "encode":
     encrypt(plain_text=text, shift_amount=shift)
 elif direction == "decode":
     pass
-# test game 5 4 3 2 1 
+# test game 5 4 3 2
